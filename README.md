@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Md Mazidur Rahman
 
-<!--
-**mazi3012/mazi3012** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BBA student from Assam | Building things as I learn
 
-Here are some ideas to get you started:
+Currently working on **Pumpkin-Shell** - a Rust CLI tool launching at [Kiroween 2026](https://kiroween.com).  
+Building for Linux and Windows, learning as I go.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+A path that found me, not one I planned.  
+Still exploring, still learning - one project at a time.
+
+---
+
+## 🛠 What I'm Building
+
+### 🎯 Pumpkin-Shell
+A cross-platform CLI tool (Linux + Windows) launching at Kiroween 2026.  
+[Rust](https://www.rust-lang.org) | [Releases](https://github.com/mazi3012/Pumpkin-Shell/releases)
+
+### 💡 Earlier Experiments
+- WordPress websites (after my first dropout - learned frontend & client work)
+- Various experiments in AI, web development, and automation
+
+---
+
+## ▪ Currently
+- **Studying:** BBA 5th Semester at Bh College, Howly
+- **Location:** Barpeta Road, Assam, India
+- **Mindset:** Learning by doing - one project at a time
+
+---
+
+## 📫 Let's Connect
+[GitHub](https://github.com/mazi3012) | [Email me](mailto:mazidurrahman30122000@gmail.com)
+
+*This path chose me. I'm just trying to keep up.*
