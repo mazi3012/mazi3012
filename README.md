@@ -13,8 +13,8 @@ Still exploring, still learning - one project at a time.
 ## 🛠 What I'm Building
 
 ### 🎯 Pumpkin-Shell
-A cross-platform CLI tool (Linux + Windows) launching at Kiroween 2026.  
-[Rust](https://www.rust-lang.org) | [Releases](https://github.com/mazi3012/Pumpkin-Shell/releases)
+A cross-platform CLI tool (Linux + Windows) 
+[Releases](https://github.com/mazi3012/Pumpkin-Shell/releases)
 
 ### 💡 Earlier Experiments
 - WordPress websites (after my first dropout - learned frontend & client work)
