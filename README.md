@@ -1,6 +1,6 @@
 # Hi, I'm Md Mazidur Rahman
 
-BBA student from Assam | Building things as I learn
+Business Management student from Assam with a little programing Knowledge | Building things as I learn
 
 Currently working on **Pumpkin-Shell** - a Rust CLI tool launching at [Kiroween 2026](https://kiroween.com).  
 Building for Linux and Windows, learning as I go.
@@ -32,4 +32,3 @@ A cross-platform CLI tool (Linux + Windows) launching at Kiroween 2026.
 ## 📫 Let's Connect
 [GitHub](https://github.com/mazi3012) | [Email me](mailto:mazidurrahman30122000@gmail.com)
 
-*This path chose me. I'm just trying to keep up.*
